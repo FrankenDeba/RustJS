@@ -1,0 +1,16 @@
+[package]
+name = "rustjs_package"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Package manager for RustJS"
+
+[dependencies]
+rustjs_engine = { path = "../rustjs_engine" }
+rustjs_cache = { path = "../rustjs_cache" }
+tracing = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

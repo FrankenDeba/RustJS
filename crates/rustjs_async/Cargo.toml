@@ -1,0 +1,18 @@
+[package]
+name = "rustjs_async"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Async runtime integration for RustJS"
+
+[dependencies]
+rustjs_engine = { path = "../rustjs_engine" }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+[lib]
+name = "rustjs_async"
+path = "src/lib.rs"

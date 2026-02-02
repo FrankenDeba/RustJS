@@ -1,0 +1,16 @@
+[package]
+name = "rustjs_http"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "HTTP server and client for RustJS"
+
+[dependencies]
+rustjs_engine = { path = "../rustjs_engine" }
+rustjs_io = { path = "../rustjs_io" }
+hyper = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }

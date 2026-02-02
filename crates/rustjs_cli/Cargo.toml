@@ -1,0 +1,22 @@
+[package]
+name = "rustjs_cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Command-line interface for RustJS"
+default-run = "rustjs"
+
+[[bin]]
+name = "rustjs"
+path = "src/main.rs"
+
+[dependencies]
+rustjs_core = { path = "../rustjs_core" }
+clap = { version = "4.4", features = ["derive"] }
+anyhow = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3.9"

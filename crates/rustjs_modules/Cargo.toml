@@ -1,0 +1,13 @@
+[package]
+name = "rustjs_modules"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Module system for RustJS"
+
+[dependencies]
+rustjs_engine = { path = "../rustjs_engine" }
+tracing = { workspace = true }

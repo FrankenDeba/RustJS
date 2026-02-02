@@ -1,0 +1,39 @@
+[workspace]
+name = "rustjs"
+members = [
+    "crates/rustjs_core",
+    "crates/rustjs_cli",
+    "crates/rustjs_quickjs",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["RustJS Contributors"]
+license = "MIT"
+repository = "https://github.com/rustjs/rustjs"
+homepage = "https://github.com/rustjs/rustjs"
+documentation = "https://github.com/rustjs/rustjs/docs"
+rust-version = "1.75"
+keywords = ["javascript", "runtime", "quickjs", "cli"]
+categories = ["command-line-utilities", "development-tools", "wasm"]
+
+[workspace.dependencies]
+rquickjs = "0.11"
+clap = { version = "4.4", features = ["derive"] }
+anyhow = "1.0"
+tracing = "0.1"
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+opt-level = 0
+debug = true
+incremental = true
